@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Kazi Kitchen Student",
+    "slug": "kazi-kitchen-student",
+    "version": "1.0.0",
+    "sdkVersion": "48.0.0",
+    "platforms": ["android", "web"],
+    "entryPoint": "./src/App.tsx"
+  }
+}

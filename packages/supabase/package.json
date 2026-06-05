@@ -1,0 +1,11 @@
+{
+  "name": "@kazi/supabase",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "deploy": "echo 'Deploy Supabase migrations and functions'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0"
+  }
+}
